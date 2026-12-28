@@ -1,0 +1,90 @@
+{
+  "players_total": 90189,
+  "players_control": 44700,
+  "players_variant": 45489,
+  "srm_chi2": 6.902,
+  "srm_p": 0.0086,
+  "share_played_zero_rounds": 0.0443,
+  "metrics": [
+    {
+      "metric": "Day-1 retention",
+      "metric_key": "retention_1",
+      "control_n": 44700,
+      "control_hits": 20034,
+      "control_rate": 0.448188,
+      "control_ci_lo": 0.443582,
+      "control_ci_hi": 0.452802,
+      "variant_n": 45489,
+      "variant_hits": 20119,
+      "variant_rate": 0.442283,
+      "variant_ci_lo": 0.437724,
+      "variant_ci_hi": 0.446851,
+      "abs_lift_pp": -0.590517,
+      "rel_lift_pct": -1.317566,
+      "z": -1.784086,
+      "p_value": 0.07441,
+      "diff_ci_lo_pp": -1.239244,
+      "diff_ci_hi_pp": 0.05821,
+      "chi2": 3.182964,
+      "chi2_p": 0.07441,
+      "mde_pp_80": 0.927896
+    },
+    {
+      "metric": "Day-7 retention",
+      "metric_key": "retention_7",
+      "control_n": 44700,
+      "control_hits": 8502,
+      "control_rate": 0.190201,
+      "control_ci_lo": 0.18659,
+      "control_ci_hi": 0.193866,
+      "variant_n": 45489,
+      "variant_hits": 8279,
+      "variant_rate": 0.182,
+      "variant_ci_lo": 0.178481,
+      "variant_ci_hi": 0.185573,
+      "abs_lift_pp": -0.82013,
+      "rel_lift_pct": -4.311903,
+      "z": -3.164359,
+      "p_value": 0.001554,
+      "diff_ci_lo_pp": -1.328155,
+      "diff_ci_hi_pp": -0.312104,
+      "chi2": 10.013167,
+      "chi2_p": 0.001554,
+      "mde_pp_80": 0.732266
+    }
+  ],
+  "guardrail_rounds": {
+    "count": {
+      "gate_30": 44700,
+      "gate_40": 45489
+    },
+    "mean": {
+      "gate_30": 52.46,
+      "gate_40": 51.3
+    },
+    "median": {
+      "gate_30": 17.0,
+      "gate_40": 16.0
+    },
+    "std": {
+      "gate_30": 256.72,
+      "gate_40": 103.29
+    },
+    "max": {
+      "gate_30": 49854,
+      "gate_40": 2640
+    }
+  },
+  "guardrail_mannwhitney_p": 0.05020880772044255,
+  "median_rounds_control": 17.0,
+  "median_rounds_variant": 16.0,
+  "median_diff_bootstrap_ci": [
+    -1.0,
+    0.0
+  ],
+  "mean_rounds_with_outlier": 51.8724567297564,
+  "mean_rounds_without_outlier": 51.32025324876924,
+  "outlier_rounds": 49854,
+  "outlier_arm": "gate_30",
+  "day1_n_needed_per_arm_for_observed_lift": 111372.09497745793
+}
